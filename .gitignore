@@ -1,2 +1,21 @@
-.idea/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Raw dataset (user-provided)
 data/
+
+# Large trained model & preprocessed binary artifacts
+outputs/*.pkl
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
